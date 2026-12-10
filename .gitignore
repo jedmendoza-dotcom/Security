@@ -1,0 +1,7 @@
+# Secrets and generated files must NEVER be committed
+config.php
+vendor/
+*.log
+logs/
+.qodo/
+.vscode/

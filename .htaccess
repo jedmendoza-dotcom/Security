@@ -1,0 +1,11 @@
+# Directory listing is off: opening a folder does not list its files.
+Options -Indexes
+# Blocked and missing pages both show "Page Not Found".
+# Change /bruteforce_lab if your folder has another name.
+ErrorDocument 404 /bruteforce_lab/404.php
+ErrorDocument 403 /bruteforce_lab/404.php
+
+<IfModule mod_headers.c>
+    Header always set X-Frame-Options "DENY"
+    Header always set X-Content-Type-Options "nosniff"
+</IfModule>
