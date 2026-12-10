@@ -1,0 +1,4 @@
+# Allow browser access to JS assets; block direct HTTP access to PHP module files.
+<FilesMatch "\.php$">
+    Require all denied
+</FilesMatch>
