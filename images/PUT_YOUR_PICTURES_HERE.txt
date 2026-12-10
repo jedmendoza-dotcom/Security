@@ -1,0 +1,1 @@
+Move bg-login.jpg and bg-register.jpg here (from your old assets folder). Without them the pages use a gradient.
